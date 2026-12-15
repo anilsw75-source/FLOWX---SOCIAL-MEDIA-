@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newsroom — Latest Stories &amp; Press | FLOWX</title>
+  <meta name="description" content="Official announcements, product launches, AI research breakthroughs, and SILVA INDUSTRY updates from the FLOWX Newsroom." />
+  <script>
+    if (localStorage.getItem('flowx-theme') === 'dark' || (!localStorage.getItem('flowx-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="antialiased selection:bg-[#0064E0] selection:text-white">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Header -->
+    <section class="bg-mesh-hero pt-14 pb-12 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#0064E0] dark:text-[#38BDF8]">FLOWX Newsroom</span>
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl text-slate-900 dark:text-white mt-2">
+            News, product launches &amp; <span class="text-gradient-flowx">press stories.</span>
+          </h1>
+          <p class="text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+            Stay up to date on FlowFeed, FlowGram, FlowChat, FlowWave, AI Core research, and engineering milestones with SILVA INDUSTRY.
+          </p>
+        </div>
+
+        <!-- Search & Category Filters -->
+        <div class="mt-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-news-filter="all" class="px-4 py-2 rounded-full text-xs font-bold bg-[#0064E0] text-white transition">All Stories</button>
+            <button type="button" data-news-filter="products" class="px-4 py-2 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition">Products &amp; Apps</button>
+            <button type="button" data-news-filter="ai" class="px-4 py-2 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition">AI &amp; XR</button>
+            <button type="button" data-news-filter="safety" class="px-4 py-2 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition">Privacy &amp; Safety</button>
+            <button type="button" data-news-filter="company" class="px-4 py-2 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition">Company</button>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <input id="news-search" type="search" placeholder="Search press releases..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-[#0064E0]" />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="py-16 bg-white dark:bg-[#070b14]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Story 1 -->
+        <article data-news-category="ai" class="bento-card rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-[#0064E0] via-[#00B4FF] to-[#7C3AED] p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 text-[11px] font-bold">AI &amp; XR</span>
+              <span class="font-display font-extrabold text-xl">FLOWX AI Core v4.2</span>
+            </div>
+            <div class="p-6 space-y-2.5">
+              <div class="text-xs text-slate-400">December 12, 2026</div>
+              <h2 class="font-display font-bold text-lg text-slate-900 dark:text-white">Real-Time 42-Language Voice Translation Arrives in FlowChat</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Speak naturally in Sinhala, English, Japanese, or Spanish while keeping 100% zero-knowledge encryption intact.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" data-open-article
+              data-article-cat="AI &amp; XR"
+              data-article-title="Real-Time 42-Language Voice Translation Arrives in FlowChat"
+              data-article-date="December 12, 2026"
+              data-article-body="Today, FLOWX and SILVA INDUSTRY are rolling out FLOWX AI Core v4.2 across FlowChat mobile and desktop apps. Using on-device neural inference paired with 28ms edge acceleration, users can now translate live voice calls and audio notes across 42 languages—without ever decrypting messages on central servers. Every key remains strictly on user devices."
+              class="text-sm font-bold text-[#0064E0] dark:text-[#38BDF8] hover:underline">
+              Read full release &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Story 2 -->
+        <article data-news-category="products" class="bento-card rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-tr from-[#F59E0B] via-[#EC4899] to-[#8B5CF6] p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 text-[11px] font-bold">Products &amp; Apps</span>
+              <span class="font-display font-extrabold text-xl">FlowGram Studio</span>
+            </div>
+            <div class="p-6 space-y-2.5">
+              <div class="text-xs text-slate-400">December 04, 2026</div>
+              <h2 class="font-display font-bold text-lg text-slate-900 dark:text-white">FlowGram Launches $1B Creator Fund &amp; 4K HDR Reels</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">New monetization payouts, AI color grading, and shoppable Reels help visual creators earn globally.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" data-open-article
+              data-article-cat="Products &amp; Apps"
+              data-article-title="FlowGram Launches $1B Creator Fund &amp; 4K HDR Reels"
+              data-article-date="December 04, 2026"
+              data-article-body="FlowGram is empowering the next wave of visual storytellers with native 4K 60fps HDR Reels playback and a $1 billion global Creator Fund. Creators in 190+ countries can now connect shoppable catalogs directly to Stories and Reels, receive instant payouts via FlowPay, and collaborate with brands seamlessly."
+              class="text-sm font-bold text-pink-600 dark:text-pink-400 hover:underline">
+              Read full release &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Story 3 -->
+        <article data-news-category="company" class="bento-card rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-slate-800 to-slate-950 p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/15 text-[11px] font-bold">Company</span>
+              <span class="font-display font-extrabold text-xl">SILVA INDUSTRY</span>
+            </div>
+            <div class="p-6 space-y-2.5">
+              <div class="text-xs text-slate-400">November 28, 2026</div>
+              <h2 class="font-display font-bold text-lg text-slate-900 dark:text-white">SILVA INDUSTRY Architects the Unified FLOWX Web Platform</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">A deep dive into how SILVA INDUSTRY built FLOWX's multi-app corporate &amp; sandbox web architecture.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" data-open-article
+              data-article-cat="Company"
+              data-article-title="SILVA INDUSTRY Architects the Unified FLOWX Web Platform"
+              data-article-date="November 28, 2026"
+              data-article-body="FLOWX partnered with SILVA INDUSTRY to unify FlowFeed, FlowGram, FlowChat, and FlowWave under one blazing-fast web architecture. Designed with modular Tailwind components, adaptive dark/light themes, and interactive web sandboxes, the platform showcases how modern social engineering scales effortlessly."
+              class="text-sm font-bold text-[#0064E0] dark:text-[#38BDF8] hover:underline">
+              Read full release &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Story 4 -->
+        <article data-news-category="safety" class="bento-card rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-emerald-500 to-teal-700 p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 text-[11px] font-bold">Privacy &amp; Safety</span>
+              <span class="font-display font-extrabold text-xl">Zero-Knowledge Audit</span>
+            </div>
+            <div class="p-6 space-y-2.5">
+              <div class="text-xs text-slate-400">November 19, 2026</div>
+              <h2 class="font-display font-bold text-lg text-slate-900 dark:text-white">2026 Independent Transparency &amp; Encryption Audit Passed</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">External security researchers confirm FlowChat and FlowFeed Secret Chats maintain 100% forward secrecy.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" data-open-article
+              data-article-cat="Privacy &amp; Safety"
+              data-article-title="2026 Independent Transparency &amp; Encryption Audit Passed"
+              data-article-date="November 19, 2026"
+              data-article-body="Independent cryptography auditors completed a comprehensive 90-day review of FLOWX's zero-knowledge messaging stack. The report verifies that metadata minimization, post-quantum key exchange previews, and automated anti-phishing shields protect over 3.2 billion monthly active people."
+              class="text-sm font-bold text-emerald-600 dark:text-emerald-400 hover:underline">
+              Read full release &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Story 5 -->
+        <article data-news-category="products" class="bento-card rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-slate-700 to-slate-900 p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 text-[11px] font-bold">Products &amp; Apps</span>
+              <span class="font-display font-extrabold text-xl">FlowWave Fediverse</span>
+            </div>
+            <div class="p-6 space-y-2.5">
+              <div class="text-xs text-slate-400">November 05, 2026</div>
+              <h2 class="font-display font-bold text-lg text-slate-900 dark:text-white">FlowWave Crosses 400M Users With Open ActivityPub Support</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Real-time conversations on FlowWave now federate seamlessly across open social servers worldwide.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" data-open-article
+              data-article-cat="Products &amp; Apps"
+              data-article-title="FlowWave Crosses 400M Users With Open ActivityPub Support"
+              data-article-date="November 05, 2026"
+              data-article-body="FlowWave has reached 400 million monthly active accounts just 14 months after launch. With open ActivityPub federation enabled, creators can reach followers across independent servers while retaining full ownership of their public graph."
+              class="text-sm font-bold text-[#0064E0] dark:text-[#38BDF8] hover:underline">
+              Read full release &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Story 6 -->
+        <article data-news-category="ai" class="bento-card rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-purple-600 to-indigo-800 p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 text-[11px] font-bold">AI &amp; XR</span>
+              <span class="font-display font-extrabold text-xl">Horizon XR Glasses</span>
+            </div>
+            <div class="p-6 space-y-2.5">
+              <div class="text-xs text-slate-400">October 22, 2026</div>
+              <h2 class="font-display font-bold text-lg text-slate-900 dark:text-white">Unveiling FLOWX Vision: 48g All-Day Spatial Smart Glasses</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Hands-free 4K POV capture for FlowGram and instant HUD live translations powered by FLOWX AI.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" data-open-article
+              data-article-cat="AI &amp; XR"
+              data-article-title="Unveiling FLOWX Vision: 48g All-Day Spatial Smart Glasses"
+              data-article-date="October 22, 2026"
+              data-article-body="At FLOWX Connect 2026, our Spatial Reality hardware team revealed FLOWX Vision—a featherweight 48g pair of everyday smart glasses featuring micro-OLED waveguides, 12-hour battery life, and seamless one-tap streaming to FlowGram and FlowFeed Live."
+              class="text-sm font-bold text-purple-600 dark:text-purple-400 hover:underline">
+              Read full release &rarr;
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Article Reader Modal -->
+  <div id="article-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <span id="modal-article-cat" class="px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950 text-[#0064E0] dark:text-sky-300 text-xs font-bold">News</span>
+        <button type="button" data-close-modal aria-label="Close modal" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-200">&times;</button>
+      </div>
+      <h3 id="modal-article-title" class="font-display font-extrabold text-2xl text-slate-900 dark:text-white"></h3>
+      <div id="modal-article-date" class="text-xs text-slate-400"></div>
+      <p id="modal-article-body" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+      <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex justify-end">
+        <button type="button" data-close-modal class="px-5 py-2.5 rounded-full bg-[#0064E0] text-white text-xs font-bold hover:bg-[#0052BA] transition">Close Article</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers at FLOWX — Build the Future With Us</title>
+  <meta name="description" content="Join FLOWX and SILVA INDUSTRY engineering teams across AI, Mobile, Security, Product Design, and Spatial Computing." />
+  <script>
+    if (localStorage.getItem('flowx-theme') === 'dark' || (!localStorage.getItem('flowx-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="antialiased selection:bg-[#0064E0] selection:text-white">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Hero -->
+    <section class="bg-mesh-hero pt-14 pb-16 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#0064E0] dark:text-[#38BDF8] mb-3">Careers at FLOWX</span>
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl text-slate-900 dark:text-white">
+          Do the most meaningful work of your career <span class="text-gradient-flowx">at global scale.</span>
+        </h1>
+        <p class="text-slate-600 dark:text-slate-300 mt-4 leading-relaxed">
+          Collaborate alongside FLOWX product builders and SILVA INDUSTRY architects shaping FlowFeed, FlowGram, FlowChat, and FlowWave for 3.2 billion people.
+        </p>
+      </div>
+    </section>
+
+    <!-- Perks & Culture -->
+    <section class="py-14 bg-white dark:bg-[#070b14] border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="font-display font-bold text-slate-900 dark:text-white">Remote-Flexible Hybrid</div>
+          <p class="text-xs text-slate-500 mt-1">Work from Colombo, Singapore, London, Menlo Park, or remotely.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="font-display font-bold text-slate-900 dark:text-white">Global Equity &amp; Bonus</div>
+          <p class="text-xs text-slate-500 mt-1">Competitive base compensation, RSUs, and annual performance grants.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="font-display font-bold text-slate-900 dark:text-white">Comprehensive Wellness</div>
+          <p class="text-xs text-slate-500 mt-1">Full family healthcare, mental health support, and wellness stipends.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="font-display font-bold text-slate-900 dark:text-white">Open Source &amp; R&amp;D</div>
+          <p class="text-xs text-slate-500 mt-1">Dedicated 20% research time to publish AI papers and open tools.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Roles Filter & List -->
+    <section class="py-16 bg-slate-50/70 dark:bg-[#090f1d]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white">Open Positions</h2>
+            <p id="jobs-count" class="text-sm font-semibold text-[#0064E0] dark:text-sky-400 mt-0.5">6 Open Roles</p>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <select id="career-dept-filter" aria-label="Filter by Department"
+              class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0064E0]">
+              <option value="all">All Teams</option>
+              <option value="engineering">Engineering</option>
+              <option value="ai">AI &amp; Research</option>
+              <option value="design">Product Design</option>
+              <option value="security">Security &amp; Privacy</option>
+            </select>
+
+            <select id="career-loc-filter" aria-label="Filter by Location"
+              class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0064E0]">
+              <option value="all">All Locations</option>
+              <option value="remote">Remote Global</option>
+              <option value="colombo">Colombo Hub</option>
+              <option value="menlo-park">Menlo Park, US</option>
+              <option value="singapore">Singapore</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Job 1 -->
+          <div data-job-dept="engineering" data-job-loc="colombo" class="bento-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0064E0]">Engineering &bull; FlowFeed</span>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mt-0.5">Staff Frontend Architect (Web Ecosystem)</h3>
+              <p class="text-xs text-slate-500 mt-1">Colombo Hub / Hybrid &bull; Partnering with SILVA INDUSTRY Web Core</p>
+            </div>
+            <button type="button" data-apply-role="Staff Frontend Architect (Web Ecosystem)" class="px-5 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition shrink-0">Apply Now</button>
+          </div>
+
+          <!-- Job 2 -->
+          <div data-job-dept="ai" data-job-loc="menlo-park" class="bento-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-purple-600">AI &amp; Research &bull; FLOWX AI</span>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mt-0.5">Senior Multimodal ML Research Scientist</h3>
+              <p class="text-xs text-slate-500 mt-1">Menlo Park, US &bull; Real-Time Speech &amp; Video Understanding</p>
+            </div>
+            <button type="button" data-apply-role="Senior Multimodal ML Research Scientist" class="px-5 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition shrink-0">Apply Now</button>
+          </div>
+
+          <!-- Job 3 -->
+          <div data-job-dept="security" data-job-loc="remote" class="bento-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Security &amp; Privacy &bull; FlowChat</span>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mt-0.5">Principal Cryptography Engineer (Zero-Knowledge)</h3>
+              <p class="text-xs text-slate-500 mt-1">Remote Global &bull; Post-Quantum E2EE Messaging Protocols</p>
+            </div>
+            <button type="button" data-apply-role="Principal Cryptography Engineer (Zero-Knowledge)" class="px-5 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition shrink-0">Apply Now</button>
+          </div>
+
+          <!-- Job 4 -->
+          <div data-job-dept="design" data-job-loc="singapore" class="bento-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Product Design &bull; FlowGram</span>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mt-0.5">Lead Product Designer, 4K Reels &amp; AR Studio</h3>
+              <p class="text-xs text-slate-500 mt-1">Singapore &bull; Mobile &amp; Spatial Creator Experiences</p>
+            </div>
+            <button type="button" data-apply-role="Lead Product Designer, 4K Reels &amp; AR Studio" class="px-5 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition shrink-0">Apply Now</button>
+          </div>
+
+          <!-- Job 5 -->
+          <div data-job-dept="engineering" data-job-loc="remote" class="bento-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0064E0]">Engineering &bull; FlowWave</span>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mt-0.5">Distributed Systems Engineer (Fediverse &amp; Real-Time)</h3>
+              <p class="text-xs text-slate-500 mt-1">Remote Global &bull; High-Throughput Rust &amp; Go Services</p>
+            </div>
+            <button type="button" data-apply-role="Distributed Systems Engineer (Fediverse &amp; Real-Time)" class="px-5 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition shrink-0">Apply Now</button>
+          </div>
+
+          <!-- Job 6 -->
+          <div data-job-dept="design" data-job-loc="colombo" class="bento-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Product Design &bull; SILVA INDUSTRY</span>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mt-0.5">Design Systems &amp; Motion Engineer</h3>
+              <p class="text-xs text-slate-500 mt-1">Colombo Hub &bull; Cross-App Accessibility &amp; Interactive UI</p>
+            </div>
+            <button type="button" data-apply-role="Design Systems &amp; Motion Engineer" class="px-5 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition shrink-0">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quick Apply Modal -->
+  <div id="apply-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0064E0]">FLOWX Talent</span>
+          <h3 id="apply-role-title" class="font-display font-extrabold text-xl text-slate-900 dark:text-white mt-0.5">Role Title</h3>
+        </div>
+        <button type="button" data-close-apply aria-label="Close application form" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300">&times;</button>
+      </div>
+
+      <form id="apply-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1.5 text-slate-700 dark:text-slate-300">Full Name</label>
+          <input type="text" required placeholder="Alex Perera" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-[#0064E0]" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1.5 text-slate-700 dark:text-slate-300">Email Address</label>
+          <input type="email" required placeholder="alex@example.com" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-[#0064E0]" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1.5 text-slate-700 dark:text-slate-300">Portfolio / GitHub / LinkedIn URL</label>
+          <input type="url" required placeholder="https://github.com/username" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-[#0064E0]" />
+        </div>
+        <div class="flex justify-end gap-3 pt-2">
+          <button type="button" data-close-apply class="px-5 py-2.5 rounded-full border border-slate-200 dark:border-slate-700 text-xs font-bold">Cancel</button>
+          <button type="submit" class="px-6 py-2.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white text-xs font-bold transition">Submit Application</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,246 @@
+/* ==========================================================================
+   FLOWX Corporate & Ecosystem Stylesheet
+   Engineered & Designed by SILVA INDUSTRY
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  --flowx-blue: #0064e0;
+  --flowx-cyan: #00c2ff;
+  --flowx-violet: #6d28d9;
+  --flowx-gram: #e1306c;
+  --flowx-chat: #00c875;
+  --flowx-wave: #111827;
+  --surface-bg: #ffffff;
+  --surface-subtle: #f4f7fb;
+  --surface-border: rgba(15, 23, 42, 0.08);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+}
+
+html.dark {
+  --surface-bg: #070b14;
+  --surface-subtle: #0e1628;
+  --surface-border: rgba(148, 163, 184, 0.14);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 100, 224, 0.6);
+}
+
+/* Glass Navbar & Mega Menu */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+}
+html.dark .glass-nav {
+  background: rgba(7, 11, 20, 0.82);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.mega-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+}
+.nav-dropdown:hover .mega-menu,
+.nav-dropdown:focus-within .mega-menu,
+.nav-dropdown.is-open .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Gradient Typography & Meshes */
+.text-gradient-flowx {
+  background: linear-gradient(120deg, #0064e0 0%, #00b4ff 50%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-gram {
+  background: linear-gradient(135deg, #f59e0b 0%, #ec4899 50%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-mesh-hero {
+  background-image:
+    radial-gradient(at 15% 15%, rgba(0, 100, 224, 0.14) 0px, transparent 50%),
+    radial-gradient(at 85% 20%, rgba(0, 194, 255, 0.14) 0px, transparent 45%),
+    radial-gradient(at 55% 85%, rgba(124, 58, 237, 0.10) 0px, transparent 50%);
+}
+html.dark .bg-mesh-hero {
+  background-image:
+    radial-gradient(at 15% 15%, rgba(0, 100, 224, 0.24) 0px, transparent 50%),
+    radial-gradient(at 85% 20%, rgba(0, 194, 255, 0.16) 0px, transparent 45%),
+    radial-gradient(at 55% 85%, rgba(124, 58, 237, 0.18) 0px, transparent 50%);
+}
+
+/* Bento Card & Hover Micro-interactions */
+.bento-card {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+}
+.bento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 45px -15px rgba(0, 100, 224, 0.14);
+}
+html.dark .bento-card:hover {
+  box-shadow: 0 22px 45px -15px rgba(0, 194, 255, 0.15);
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Floating Animation */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.95); opacity: 0.7; }
+  70% { transform: scale(1.12); opacity: 0; }
+  100% { transform: scale(1.12); opacity: 0; }
+}
+.pulse-ring::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 2px solid currentColor;
+  animation: pulseRing 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* FlowGram Story Ring */
+.story-ring {
+  padding: 2.5px;
+  background: linear-gradient(135deg, #f59e0b, #ec4899, #8b5cf6);
+  border-radius: 9999px;
+}
+
+/* Infinite Marquee */
+@keyframes marqueeScroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Interactive Tabs & Active States */
+.app-tab-btn.active {
+  background: #0064e0;
+  color: #ffffff;
+  box-shadow: 0 10px 25px -8px rgba(0, 100, 224, 0.55);
+}
+html.dark .app-tab-btn.active {
+  background: #0077ff;
+  color: #ffffff;
+}
+
+/* Toast Notification */
+.flowx-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  transform: translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.flowx-toast.show {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Fade-in for dynamic sandbox items */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade {
+  animation: fadeSlideIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Subtle grid background */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+}
+html.dark .bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+}

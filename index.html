@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLOWX — Connecting Worlds | Designed & Engineered by SILVA INDUSTRY</title>
+  <meta name="description" content="FLOWX builds technologies that help people connect, find communities, and grow businesses across FlowFeed, FlowGram, FlowChat, and FlowWave. Engineered by SILVA INDUSTRY." />
+  <script>
+    if (localStorage.getItem('flowx-theme') === 'dark' || (!localStorage.getItem('flowx-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="antialiased selection:bg-[#0064E0] selection:text-white">
+  <!-- Shared Navigation -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- 1. Hero Section (Meta Corporate Inspired) -->
+    <section class="relative overflow-hidden bg-mesh-hero pt-14 pb-20 lg:pt-24 lg:pb-28">
+      <div class="absolute inset-0 bg-grid-pattern pointer-events-none opacity-60"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 space-y-7">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/80 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800 shadow-sm backdrop-blur">
+              <span class="w-2 h-2 rounded-full bg-[#0064E0] animate-ping"></span>
+              <span class="text-xs font-semibold tracking-wide text-slate-700 dark:text-slate-200">
+                FLOWX 2026 Ecosystem &bull; Built by <strong class="text-[#0064E0] dark:text-[#38BDF8]">SILVA INDUSTRY</strong>
+              </span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.08] tracking-tight text-slate-900 dark:text-white">
+              Building the future of <span class="text-gradient-flowx">human connection.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
+              FLOWX empowers billions of people to share ideas, build vibrant communities, message privately, and create together across <strong>FlowFeed</strong>, <strong>FlowGram</strong>, <strong>FlowChat</strong>, and <strong>FlowWave</strong>.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="apps.html" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#0064E0] hover:bg-[#0052BA] text-white font-semibold text-sm shadow-lg shadow-blue-600/25 transition transform hover:-translate-y-0.5">
+                <span>Explore Our Apps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+              <a href="apps.html#sandbox" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-[#0064E0] text-slate-800 dark:text-slate-100 font-semibold text-sm shadow-sm transition">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                <span>Try Live Web Sandbox</span>
+              </a>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="pt-4 flex flex-wrap items-center gap-6 text-xs font-medium text-slate-500 dark:text-slate-400">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-[#0064E0]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                <span>Zero-Knowledge E2EE</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                <span>FLOWX AI Core v4.2</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span>190+ Countries</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual: Interactive Ecosystem Device Matrix -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative rounded-3xl bg-white/75 dark:bg-slate-900/80 border border-white/80 dark:border-slate-800 shadow-2xl backdrop-blur-xl p-5 sm:p-6 animate-float">
+              <!-- Top Window Bar -->
+              <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-200/70 dark:border-slate-800">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+                  <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                  <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                </div>
+                <span class="text-[11px] font-mono-code font-semibold text-slate-400">flowx.os / unified-social-graph</span>
+                <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/70 text-[#0064E0] dark:text-sky-300">LIVE</span>
+              </div>
+
+              <!-- 4 App Cards Grid -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- FlowFeed -->
+                <a href="apps.html#flowfeed" class="group p-4 rounded-2xl bg-gradient-to-br from-blue-50/90 to-white dark:from-slate-800 dark:to-slate-900 border border-blue-100 dark:border-slate-700/80 hover:border-[#0064E0] transition">
+                  <div class="flex items-center justify-between mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0064E0] to-[#00A3FF] text-white flex items-center justify-center font-display font-extrabold text-lg shadow-md">f</div>
+                    <span class="text-[11px] font-semibold text-[#0064E0] dark:text-sky-400">1.9B+ Daily</span>
+                  </div>
+                  <h3 class="font-display font-bold text-slate-900 dark:text-white group-hover:text-[#0064E0] transition">FlowFeed</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Groups, Marketplace, Events & intelligent community feeds.</p>
+                </a>
+
+                <!-- FlowGram -->
+                <a href="apps.html#flowgram" class="group p-4 rounded-2xl bg-gradient-to-br from-pink-50/90 to-white dark:from-slate-800 dark:to-slate-900 border border-pink-100 dark:border-slate-700/80 hover:border-pink-500 transition">
+                  <div class="flex items-center justify-between mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#F59E0B] via-[#EC4899] to-[#8B5CF6] text-white flex items-center justify-center font-display font-extrabold text-lg shadow-md">G</div>
+                    <span class="text-[11px] font-semibold text-pink-600 dark:text-pink-400">Reels 4K</span>
+                  </div>
+                  <h3 class="font-display font-bold text-slate-900 dark:text-white group-hover:text-pink-500 transition">FlowGram</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Short-form Reels, 24h Stories & creator monetization.</p>
+                </a>
+
+                <!-- FlowChat -->
+                <a href="apps.html#flowchat" class="group p-4 rounded-2xl bg-gradient-to-br from-emerald-50/90 to-white dark:from-slate-800 dark:to-slate-900 border border-emerald-100 dark:border-slate-700/80 hover:border-emerald-500 transition">
+                  <div class="flex items-center justify-between mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#00C875] to-[#059669] text-white flex items-center justify-center font-display font-extrabold text-lg shadow-md">C</div>
+                    <span class="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">E2EE Locked</span>
+                  </div>
+                  <h3 class="font-display font-bold text-slate-900 dark:text-white group-hover:text-emerald-500 transition">FlowChat</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Zero-knowledge messaging, HD calls & Business Channels.</p>
+                </a>
+
+                <!-- FlowWave -->
+                <a href="apps.html#flowwave" class="group p-4 rounded-2xl bg-gradient-to-br from-slate-100 to-white dark:from-slate-800 dark:to-slate-900 border border-slate-200 dark:border-slate-700/80 hover:border-slate-500 transition">
+                  <div class="flex items-center justify-between mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-800 to-slate-950 dark:from-slate-600 dark:to-slate-900 text-white flex items-center justify-center font-display font-extrabold text-lg shadow-md">@</div>
+                    <span class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">Real-Time</span>
+                  </div>
+                  <h3 class="font-display font-bold text-slate-900 dark:text-white group-hover:text-[#0064E0] transition">FlowWave</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Public conversations, breaking threads & creator voice.</p>
+                </a>
+              </div>
+
+              <!-- Live Status Footer inside Hero Card -->
+              <div class="mt-4 p-3.5 rounded-2xl bg-slate-900 dark:bg-slate-950 text-white flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span class="text-xs font-medium">All 4 apps unified by <strong>FLOWX Cloud</strong></span>
+                </div>
+                <a href="apps.html#sandbox" class="text-xs font-bold text-sky-400 hover:underline whitespace-nowrap">Open Sandbox &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Global Scale Metrics -->
+    <section class="border-y border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#090f1d]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+          <div class="reveal">
+            <div class="font-display font-extrabold text-3xl sm:text-4xl text-gradient-flowx" data-count="3.2" data-decimals="1" data-suffix="B+">0</div>
+            <p class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Monthly Active People</p>
+          </div>
+          <div class="reveal">
+            <div class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white" data-count="190" data-suffix="+">0</div>
+            <p class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Countries & Regions</p>
+          </div>
+          <div class="reveal">
+            <div class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white" data-count="14" data-suffix="ms">0</div>
+            <p class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Global Edge Messaging Latency</p>
+          </div>
+          <div class="reveal">
+            <div class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-500" data-count="100" data-suffix="%">0</div>
+            <p class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">E2EE Private Chats</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Family of Apps Deep Showcase (Meta Style) -->
+    <section class="py-20 lg:py-28 bg-slate-50/70 dark:bg-[#070b14]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14 reveal">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#0064E0] dark:text-[#38BDF8]">Our Family of Apps</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white mt-2">
+            Every way you connect, <span class="text-gradient-flowx">under one roof.</span>
+          </h2>
+          <p class="text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+            Like the world's largest social platforms combined—reimagined with faster performance, creator-first tools, and unbreakable privacy.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-7">
+          <!-- FlowFeed (Facebook Equivalent) -->
+          <article class="bento-card reveal rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#0064E0] to-[#00A3FF] text-white flex items-center justify-center font-display font-extrabold text-2xl shadow-lg shadow-blue-500/25">f</div>
+                  <div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white">FlowFeed</h3>
+                    <span class="text-xs font-medium text-slate-500">Social Communities & Marketplace</span>
+                  </div>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/60 text-[#0064E0] dark:text-sky-300">Social Hub</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                Connect with friends, join niche Groups, organize local Events, and buy or sell seamlessly on FlowFeed Marketplace with AI-verified safety.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-7">
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Smart News Feed</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Verified Marketplace</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Live Rooms</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-5 border-t border-slate-100 dark:border-slate-800">
+              <a href="apps.html#flowfeed" class="text-sm font-bold text-[#0064E0] dark:text-[#38BDF8] hover:underline">Explore FlowFeed &rarr;</a>
+              <a href="apps.html#sandbox" class="text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white">Try Live Demo</a>
+            </div>
+          </article>
+
+          <!-- FlowGram (Instagram Equivalent) -->
+          <article class="bento-card reveal rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#F59E0B] via-[#EC4899] to-[#8B5CF6] text-white flex items-center justify-center font-display font-extrabold text-2xl shadow-lg shadow-pink-500/25">G</div>
+                  <div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white">FlowGram</h3>
+                    <span class="text-xs font-medium text-slate-500">Visual Stories, Photos & 4K Reels</span>
+                  </div>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-pink-50 dark:bg-pink-950/60 text-pink-600 dark:text-pink-300">Creators</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                Express your visual world with crystal-clear 4K HDR Reels, interactive 24-hour Stories, shoppable creator storefronts, and AI editing tools.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-7">
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">4K HDR Reels</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Creator Payouts</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">AR Studio</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-5 border-t border-slate-100 dark:border-slate-800">
+              <a href="apps.html#flowgram" class="text-sm font-bold text-pink-600 dark:text-pink-400 hover:underline">Explore FlowGram &rarr;</a>
+              <a href="apps.html#sandbox" class="text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white">Try Stories Demo</a>
+            </div>
+          </article>
+
+          <!-- FlowChat (WhatsApp Equivalent) -->
+          <article class="bento-card reveal rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#00C875] to-[#059669] text-white flex items-center justify-center font-display font-extrabold text-2xl shadow-lg shadow-emerald-500/25">C</div>
+                  <div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white">FlowChat</h3>
+                    <span class="text-xs font-medium text-slate-500">Private Messaging & Voice/Video</span>
+                  </div>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-300">E2EE Encrypted</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                Fast, reliable, zero-knowledge encrypted messaging across mobile, desktop, and web—with 64-person HD video calls and Business APIs.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-7">
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">14ms Delivery</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Broadcast Channels</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">2GB File Sharing</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-5 border-t border-slate-100 dark:border-slate-800">
+              <a href="apps.html#flowchat" class="text-sm font-bold text-emerald-600 dark:text-emerald-400 hover:underline">Explore FlowChat &rarr;</a>
+              <a href="apps.html#sandbox" class="text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white">Test Live Chat</a>
+            </div>
+          </article>
+
+          <!-- FlowWave (Threads Equivalent) -->
+          <article class="bento-card reveal rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-950 dark:from-slate-700 dark:to-slate-900 text-white flex items-center justify-center font-display font-extrabold text-2xl shadow-lg">@</div>
+                  <div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white">FlowWave</h3>
+                    <span class="text-xs font-medium text-slate-500">Real-Time Public Conversations</span>
+                  </div>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Open Social</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                Join the world's real-time pulse. Follow creators, journalists, and tech leaders in crisp text threads, live audio spaces, and federated topics.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-7">
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Live Topics</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Fediverse Ready</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Audio Spaces</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-5 border-t border-slate-100 dark:border-slate-800">
+              <a href="apps.html#flowwave" class="text-sm font-bold text-slate-900 dark:text-white hover:text-[#0064E0] transition">Explore FlowWave &rarr;</a>
+              <a href="apps.html#sandbox" class="text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white">Post a Wave</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Marquee Ticker -->
+    <div class="py-5 bg-[#0064E0] text-white overflow-hidden select-none">
+      <div class="marquee-track items-center gap-10 text-sm font-display font-bold tracking-wide uppercase">
+        <span>FLOWX AI Core v4.2</span>
+        <span>&bull;</span>
+        <span>FlowFeed Communities</span>
+        <span>&bull;</span>
+        <span>FlowGram 4K Reels</span>
+        <span>&bull;</span>
+        <span>FlowChat Zero-Knowledge E2EE</span>
+        <span>&bull;</span>
+        <span>FlowWave Live Threads</span>
+        <span>&bull;</span>
+        <span>Spatial Reality XR</span>
+        <span>&bull;</span>
+        <span>Engineered by SILVA INDUSTRY</span>
+        <span>&bull;</span>
+        <span>FLOWX AI Core v4.2</span>
+        <span>&bull;</span>
+        <span>FlowFeed Communities</span>
+        <span>&bull;</span>
+        <span>FlowGram 4K Reels</span>
+        <span>&bull;</span>
+        <span>FlowChat Zero-Knowledge E2EE</span>
+        <span>&bull;</span>
+        <span>FlowWave Live Threads</span>
+        <span>&bull;</span>
+        <span>Spatial Reality XR</span>
+        <span>&bull;</span>
+        <span>Engineered by SILVA INDUSTRY</span>
+        <span>&bull;</span>
+      </div>
+    </div>
+
+    <!-- 5. Technologies & AI Spotlight -->
+    <section class="py-20 lg:py-28 bg-slate-950 text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top_right,#0064E0,transparent_50%),radial-gradient(circle_at_bottom_left,#7C3AED,transparent_45%)]"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6 reveal">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-sky-400">Next-Gen Infrastructure</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight">
+              AI &amp; Spatial Computing that moves at the speed of life.
+            </h2>
+            <p class="text-slate-300 leading-relaxed">
+              From real-time 42-language voice translation in FlowChat to lightweight Spatial XR glasses and open-weights AI models, FLOWX and SILVA INDUSTRY build the foundational tech powering modern social ecosystems.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <div class="font-display font-bold text-sky-400">FLOWX AI Core</div>
+                <p class="text-xs text-slate-300 mt-1">Multimodal assistant &amp; 28ms real-time safety inference.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <div class="font-display font-bold text-purple-400">Spatial Reality XR</div>
+                <p class="text-xs text-slate-300 mt-1">Mixed-reality social spaces &amp; smart eyewear.</p>
+              </div>
+            </div>
+            <div class="pt-2">
+              <a href="technologies.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-slate-950 font-bold text-sm hover:bg-sky-50 transition">
+                <span>Explore Technologies &amp; AI</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Tech Card -->
+          <div class="lg:col-span-6 reveal">
+            <div class="rounded-3xl bg-slate-900/90 border border-slate-800 p-6 sm:p-8 shadow-2xl space-y-5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-mono-code text-emerald-400 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  SILVA-ENGINE // GLOBAL TELEMETRY
+                </span>
+                <span class="text-xs text-slate-400">2026.12</span>
+              </div>
+              <div class="space-y-3">
+                <div>
+                  <div class="flex justify-between text-xs mb-1.5">
+                    <span class="text-slate-300">Zero-Knowledge Message Throughput</span>
+                    <span class="font-mono-code text-sky-400">128M msg/sec</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
+                    <div class="h-full w-[92%] rounded-full bg-gradient-to-r from-[#0064E0] to-cyan-400"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs mb-1.5">
+                    <span class="text-slate-300">FLOWX AI Automated Harm Mitigation</span>
+                    <span class="font-mono-code text-emerald-400">99.8%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
+                    <div class="h-full w-[99%] rounded-full bg-gradient-to-r from-emerald-500 to-teal-400"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs mb-1.5">
+                    <span class="text-slate-300">Renewable Data Center Energy</span>
+                    <span class="font-mono-code text-purple-400">100% Net Zero</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
+                    <div class="h-full w-full rounded-full bg-gradient-to-r from-purple-500 to-pink-500"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 font-mono-code text-xs text-slate-300 space-y-1">
+                <div class="text-slate-500">// Unified Cross-App Identity SDK</div>
+                <div><span class="text-purple-400">await</span> flowx.<span class="text-sky-400">connect</span>({ apps: [<span class="text-emerald-400">'FlowFeed'</span>, <span class="text-pink-400">'FlowGram'</span>, <span class="text-emerald-300">'FlowChat'</span>] });</div>
+                <div class="text-emerald-400">&gt; Connected securely via Silva Industry Architecture.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Latest from Newsroom -->
+    <section class="py-20 bg-white dark:bg-[#070b14]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#0064E0] dark:text-[#38BDF8]">Newsroom</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white mt-2">Latest announcements</h2>
+          </div>
+          <a href="newsroom.html" class="text-sm font-bold text-[#0064E0] dark:text-[#38BDF8] hover:underline">View all stories &rarr;</a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+          <a href="newsroom.html" class="bento-card reveal rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden group">
+            <div class="h-44 bg-gradient-to-br from-[#0064E0] via-[#00A3FF] to-[#7C3AED] p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 backdrop-blur text-[11px] font-bold">AI &amp; Engineering</span>
+              <span class="font-display font-extrabold text-xl">FLOWX AI Core v4.2</span>
+            </div>
+            <div class="p-6">
+              <div class="text-xs text-slate-400 mb-2">December 12, 2026</div>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white group-hover:text-[#0064E0] transition">Introducing Real-Time 42-Language Voice Translation in FlowChat</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 line-clamp-2">Break language barriers instantly while keeping 100% end-to-end zero-knowledge privacy intact.</p>
+            </div>
+          </a>
+
+          <a href="newsroom.html" class="bento-card reveal rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden group">
+            <div class="h-44 bg-gradient-to-tr from-[#F59E0B] via-[#EC4899] to-[#8B5CF6] p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/20 backdrop-blur text-[11px] font-bold">Creators</span>
+              <span class="font-display font-extrabold text-xl">FlowGram Studio</span>
+            </div>
+            <div class="p-6">
+              <div class="text-xs text-slate-400 mb-2">December 04, 2026</div>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white group-hover:text-pink-500 transition">FlowGram Launches $1B Creator Fund &amp; 4K HDR Reels Editing</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 line-clamp-2">New monetization tools, instant brand collabs, and spatial filters empower millions of creators.</p>
+            </div>
+          </a>
+
+          <a href="about.html#silva-industry" class="bento-card reveal rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 overflow-hidden group">
+            <div class="h-44 bg-gradient-to-br from-slate-800 to-slate-950 p-6 flex flex-col justify-between text-white">
+              <span class="self-start px-3 py-1 rounded-full bg-white/15 backdrop-blur text-[11px] font-bold">Company &amp; Partner</span>
+              <span class="font-display font-extrabold text-xl">SILVA INDUSTRY</span>
+            </div>
+            <div class="p-6">
+              <div class="text-xs text-slate-400 mb-2">November 28, 2026</div>
+              <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white group-hover:text-[#0064E0] transition">How SILVA INDUSTRY Architected the Unified FLOWX Web Platform</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 line-clamp-2">Inside the engineering partnership that brought FlowFeed, FlowGram, FlowChat, and FlowWave together.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SILVA INDUSTRY & Careers CTA -->
+    <section class="py-16 bg-slate-50 dark:bg-[#090f1d] border-t border-slate-200/80 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal rounded-3xl bg-gradient-to-r from-[#0064E0] via-[#0084FF] to-[#7C3AED] p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 shadow-2xl">
+          <div class="space-y-3 max-w-2xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-bold uppercase tracking-wider">Crafted by SILVA INDUSTRY</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl">Ready to build what connects the world next?</h2>
+            <p class="text-blue-50 text-sm sm:text-base leading-relaxed">
+              Explore open engineering, AI research, and product design careers at FLOWX, or partner with SILVA INDUSTRY on next-generation digital platforms.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="careers.html" class="px-6 py-3.5 rounded-full bg-white text-[#0064E0] font-bold text-sm hover:bg-blue-50 transition shadow-md">Explore Careers</a>
+            <a href="contact.html" class="px-6 py-3.5 rounded-full bg-slate-950/30 border border-white/30 text-white font-bold text-sm hover:bg-slate-950/50 transition">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer id="site-footer"></footer>
+</body>
+</html>
